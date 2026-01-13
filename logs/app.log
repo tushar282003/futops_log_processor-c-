@@ -1,0 +1,5 @@
+[2026-01-13 10:25:30] INFO Application started
+[2026-01-13 10:25:31] WARNING Low memory
+[2026-01-13 10:25:32] ERROR Database connection failed
+[2026-01-13 10:25:33] DEBUG Debug mode on
+INVALID LOG LINE
